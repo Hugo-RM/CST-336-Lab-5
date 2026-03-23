@@ -10,8 +10,8 @@ app.use(express.static("public"));
 // root
 
 app.get('/', async(req, res) => {
-    try {    
-        let url ="https://pixabay.com/api/?key=5589438-47a0bca778bf23fc2e8c5bf3e&per_page=50&orientation=horizontal&q=solar%20system";
+    try {
+        let url = "https://pixabay.com/api/?key=5589438-47a0bca778bf23fc2e8c5bf3e&per_page=50&orientation=horizontal&q=solar%20system";
 
         let response = await fetch(url);
 
