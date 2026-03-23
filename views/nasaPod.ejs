@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+</head>
+<body>
+    <h1 class="bg-info text-white p-3 m-0"> The Solar System </h1>
+
+    <%- include("partials/nav.ejs") %>
+    
+    <% if (mediaType === "video") { %>
+        <video src="<%= nasaPod %>" controls autoplay loop>
+            Your browser does not support video.
+        </video>
+    <% } else { %>
+        <img src="<%= nasaPod %>" alt="NASA Picture of the Day">
+    <% } %>
+
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>
